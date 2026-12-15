@@ -3,7 +3,7 @@ module github.com/gitops-tools/kustomization-auto-deployer
 go 1.27.0
 
 require (
-	github.com/fluxcd/kustomize-controller/api v1.10.2
+	github.com/fluxcd/kustomize-controller/api v1.10.3
 	github.com/fluxcd/pkg/apis/meta v1.40.0
 	github.com/fluxcd/pkg/runtime v0.124.0
 	github.com/fluxcd/source-controller/api v1.10.3
